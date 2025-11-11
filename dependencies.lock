@@ -1,4 +1,15 @@
 dependencies:
+  abobija/rc522:
+    component_hash: 
+      041887e58a81f8261aa370bd5f62b54edfe0396e226fb565ae14ce41af0ad891
+    dependencies:
+    - name: idf
+      require: private
+      version: ^5.0
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.4.3
   espressif/led_strip:
     component_hash: 
       67d2744208e9c12d8b1992d21c979396c1726e57cb7e35e7c171c515be20f8ea
@@ -15,8 +26,9 @@ dependencies:
       type: idf
     version: 5.1.6
 direct_dependencies:
+- abobija/rc522
 - espressif/led_strip
 - idf
-manifest_hash: b1a934071b188f496e98291471112044569f2fe415c5b5c152fec2be1c475c5a
+manifest_hash: 5aae79454639a53a5c46626a370da5b9ff97dd06efe047ac6b7a8563d012bcf6
 target: esp32s3
 version: 2.0.0

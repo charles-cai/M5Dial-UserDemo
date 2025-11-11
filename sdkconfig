@@ -2376,6 +2376,12 @@ CONFIG_LV_USE_DEMO_STRESS=y
 # CONFIG_LV_USE_DEMO_MUSIC is not set
 # end of Demos
 # end of LVGL configuration
+
+#
+# RC522
+#
+CONFIG_RC522_PREVENT_SECTOR_TRAILER_WRITE=y
+# end of RC522
 # end of Component config
 
 # CONFIG_IDF_EXPERIMENTAL_FEATURES is not set
